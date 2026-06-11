@@ -2,482 +2,69 @@
 <html lang="pt-BR">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>NBC PG 01 - Penalidades Éticas</title>
-
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>Trilha Professor Moreira Mobile - NBC PG 01</title>
 <style>
-*{box-sizing:border-box;margin:0;padding:0}
-
-body{
-  font-family:Arial,sans-serif;
-  background:#061a33;
-  color:#fff;
-}
-
-.app{
-  max-width:430px;
-  margin:auto;
-  min-height:100vh;
-  background:linear-gradient(180deg,#061a33,#0b2a50);
-  padding:14px;
-  padding-bottom:105px;
-}
-
-header{
-  text-align:center;
-  background:#021326;
-  border:2px solid #3b82f6;
-  border-radius:18px;
-  padding:14px;
-  margin-bottom:12px;
-}
-
-header h1{
-  font-size:19px;
-  color:#dbeafe;
-}
-
-header p{
-  font-size:14px;
-  color:#bfdbfe;
-  margin-top:5px;
-}
-
-.top-menu{
-  display:flex;
-  gap:8px;
-  margin-bottom:12px;
-}
-
-.top-menu button{
-  flex:1;
-  background:#1d4ed8;
-  color:white;
-  border:none;
-  padding:11px;
-  border-radius:12px;
-  font-weight:bold;
-  font-size:14px;
-}
-
-.progress{
-  text-align:center;
-  color:#bfdbfe;
-  font-size:14px;
-  margin-bottom:12px;
-}
-
-.card{
-  background:#f8fbff;
-  color:#07182f;
-  border-radius:18px;
-  padding:18px;
-  margin-bottom:16px;
-  box-shadow:0 6px 18px rgba(0,0,0,.25);
-}
-
-.card h2{
-  color:#0b2a50;
-  font-size:20px;
-  margin-bottom:12px;
-}
-
-.card h3{
-  color:#123e70;
-  margin:14px 0 8px;
-  font-size:17px;
-}
-
-.card p,.card li{
-  font-size:16px;
-  line-height:1.5;
-  margin-bottom:8px;
-}
-
-ul{padding-left:22px}
-
-.badge{
-  display:inline-block;
-  background:#dbeafe;
-  color:#0b2a50;
-  padding:6px 10px;
-  border-radius:999px;
-  font-weight:bold;
-  margin:4px 0;
-}
-
-.section{display:none}
-.section.active{display:block}
-
-.questao{
-  font-size:17px;
-  font-weight:bold;
-  margin-bottom:14px;
-}
-
-.alternativa{
-  width:100%;
-  text-align:left;
-  border:none;
-  background:#e0f2fe;
-  color:#061a33;
-  padding:13px;
-  margin:7px 0;
-  border-radius:12px;
-  font-size:16px;
-}
-
-.correta{
-  background:#bbf7d0!important;
-  color:#064e3b!important;
-  font-weight:bold;
-}
-
-.errada{
-  background:#fecaca!important;
-  color:#7f1d1d!important;
-  font-weight:bold;
-}
-
-.feedback{
-  display:none;
-  background:#eff6ff;
-  border-left:6px solid #2563eb;
-  color:#061a33;
-  padding:12px;
-  border-radius:10px;
-  margin-top:12px;
-  font-size:15px;
-  line-height:1.5;
-}
-
-.mapa{
-  background:#fff;
-  color:#061a33;
-  border-radius:18px;
-  padding:18px;
-}
-
-.no{
-  background:#dbeafe;
-  border-left:6px solid #1d4ed8;
-  padding:12px;
-  border-radius:12px;
-  margin-bottom:12px;
-}
-
-.nav{
-  position:fixed;
-  bottom:0;
-  left:0;
-  right:0;
-  background:#021326;
-  padding:12px;
-  display:flex;
-  justify-content:center;
-  gap:8px;
-  border-top:2px solid #3b82f6;
-}
-
-.nav button{
-  background:#2563eb;
-  color:white;
-  border:none;
-  padding:12px 13px;
-  border-radius:12px;
-  font-size:14px;
-  font-weight:bold;
-}
-
-.nav button:disabled{background:#64748b}
-
-footer{
-  text-align:center;
-  color:#bfdbfe;
-  font-size:12px;
-  margin-top:20px;
-}
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+:root{--azul:#061a33;--azul2:#0b2a50;--azul3:#2563eb;--claro:#f8fbff;--texto:#07182f;--rosa:#ffe4ef;--verde:#bbf7d0;--vermelho:#fecaca}
+body{font-family:Arial,Helvetica,sans-serif;background:var(--azul);color:#fff;min-height:100vh;overflow-x:hidden}.app{max-width:430px;margin:0 auto;min-height:100vh;background:linear-gradient(180deg,#061a33,#0b2a50);padding:14px 14px 108px}header{text-align:center;background:#021326;border:2px solid #3b82f6;border-radius:18px;padding:14px;margin-bottom:12px;box-shadow:0 8px 20px rgba(0,0,0,.25)}header h1{font-size:19px;color:#dbeafe;line-height:1.25}header p{font-size:14px;color:#bfdbfe;margin-top:6px}.bloqueio{position:fixed;inset:0;background:linear-gradient(180deg,#061a33,#0b2a50);z-index:9999;display:flex;align-items:center;justify-content:center;padding:18px}.lock-card{width:100%;max-width:430px;background:#f8fbff;color:#07182f;border-radius:24px;padding:24px 18px;box-shadow:0 20px 50px rgba(0,0,0,.45);text-align:center;border:3px solid #3b82f6}.lock-card h1{font-size:24px;color:#061a33;margin-bottom:8px}.lock-card h2{font-size:17px;color:#1d4ed8;margin-bottom:14px}.lock-card p{font-size:15px;line-height:1.45;margin-bottom:12px}.lock-card input{width:100%;padding:15px;border-radius:14px;border:2px solid #93c5fd;font-size:17px;margin:10px 0 12px;color:#07182f}.whats{width:100%;border:none;border-radius:14px;background:#16a34a;color:white;font-weight:bold;font-size:16px;padding:15px;margin-bottom:10px}.entrar{width:100%;border:none;border-radius:14px;background:#2563eb;color:white;font-weight:bold;font-size:16px;padding:15px}.aviso{font-size:12px!important;color:#475569;margin-top:10px!important}.top-menu{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;margin-bottom:12px}.top-menu button{background:#1d4ed8;color:white;border:none;padding:12px 8px;border-radius:13px;font-weight:bold;font-size:14px}.progress{text-align:center;color:#bfdbfe;font-size:14px;margin-bottom:12px}.section{display:none}.section.active{display:block}.card{background:var(--claro);color:var(--texto);border-radius:18px;padding:18px;margin-bottom:16px;box-shadow:0 6px 18px rgba(0,0,0,.25)}.card h2{color:#0b2a50;font-size:20px;margin-bottom:12px}.card h3{color:#123e70;margin:14px 0 8px;font-size:17px}.card p,.card li{font-size:16px;line-height:1.5;margin-bottom:8px}ul{padding-left:22px}.badge{display:inline-block;background:#dbeafe;color:#0b2a50;padding:7px 11px;border-radius:999px;font-weight:bold;margin:4px 0}.trilha-step{background:#eaf2ff;border-left:6px solid #2563eb;border-radius:14px;padding:13px;margin:10px 0}.flash-area{perspective:1000px}.flashcard{min-height:310px;position:relative;transform-style:preserve-3d;transition:transform .55s;cursor:pointer}.flashcard.virado{transform:rotateY(180deg)}.face{position:absolute;inset:0;backface-visibility:hidden;border-radius:20px;padding:22px;display:flex;flex-direction:column;justify-content:center;box-shadow:0 8px 22px rgba(0,0,0,.25)}.frente{background:var(--rosa);color:#701a34;border:3px solid #f9a8d4}.verso{background:#dbeafe;color:#061a33;border:3px solid #93c5fd;transform:rotateY(180deg)}.face small{font-weight:bold;margin-bottom:14px;opacity:.8}.face h2{font-size:22px;line-height:1.35}.face p,.face li{font-size:17px;line-height:1.48}.toque{text-align:center;color:#bfdbfe;font-size:13px;margin-top:8px}.questao{font-size:17px;font-weight:bold;margin-bottom:14px}.alternativa{width:100%;text-align:left;border:none;background:#e0f2fe;color:#061a33;padding:13px;margin:7px 0;border-radius:12px;font-size:16px}.correta{background:var(--verde)!important;color:#064e3b!important;font-weight:bold}.errada{background:var(--vermelho)!important;color:#7f1d1d!important;font-weight:bold}.feedback{display:none;background:#eff6ff;border-left:6px solid #2563eb;color:#061a33;padding:12px;border-radius:10px;margin-top:12px;font-size:15px;line-height:1.5}.mapa{background:#fff;color:#061a33;border-radius:18px;padding:18px}.no{background:#dbeafe;border-left:6px solid #1d4ed8;padding:12px;border-radius:12px;margin-bottom:12px}.nav{position:fixed;bottom:0;left:0;right:0;background:#021326;padding:12px;display:flex;justify-content:center;gap:8px;border-top:2px solid #3b82f6;z-index:20}.nav button{background:#2563eb;color:white;border:none;padding:12px 13px;border-radius:12px;font-size:14px;font-weight:bold}.nav button:disabled{background:#64748b}footer{text-align:center;color:#bfdbfe;font-size:12px;margin-top:20px}.oculto{display:none!important}
 </style>
 </head>
-
 <body>
-
+<div class="bloqueio" id="bloqueio">
+  <div class="lock-card">
+    <h1>Curso de Contabilidade<br>Professor Moreira</h1>
+    <h2>Trilha Mobile - NBC PG 01</h2>
+    <p>Digite seu nome para iniciar a trilha.</p>
+    <input id="nomeAluno" type="text" placeholder="Nome do aluno">
+    <button class="whats" onclick="enviarNome()">📲 Enviar nome pelo WhatsApp</button>
+    <button class="entrar" onclick="liberarTrilha()">🔓 Começar a trilha</button>
+    <p class="aviso">WhatsApp do Professor Moreira: (61) 98532-3574</p>
+  </div>
+</div>
 <div class="app">
-
-<header>
-  <h1>Curso de Contabilidade Professor Moreira</h1>
-  <p>NBC PG 01 – Penalidades Éticas</p>
-</header>
-
-<div class="top-menu">
-  <button onclick="irPara(0)">📘 Conceitos</button>
-  <button onclick="irPara(4)">🎯 Quiz</button>
-  <button onclick="irPara(14)">🧠 Mapa</button>
-</div>
-
+<header><h1>Curso de Contabilidade Professor Moreira</h1><p>NBC PG 01 – Penalidades Éticas</p></header>
+<div class="top-menu"><button onclick="irPara(0)">🚀 Trilha</button><button onclick="irPara(4)">🧠 Flashcards</button><button onclick="irPara(12)">🎯 Quiz</button><button onclick="irPara(22)">🗺️ Mapa</button></div>
 <div class="progress" id="progress"></div>
-
-<section class="section active">
-<div class="card">
-<h2>📘 Penalidades Éticas</h2>
-<p>A transgressão de preceito da NBC PG 01 constitui <strong>infração ética</strong>.</p>
-<p>Segundo a gravidade, podem ser aplicadas:</p>
-<p><span class="badge">Advertência reservada</span></p>
-<p><span class="badge">Censura reservada</span></p>
-<p><span class="badge">Censura pública</span></p>
-<h3>⚠️ Pegadinha</h3>
-<p>Não existe <strong>advertência pública</strong> entre essas penalidades.</p>
+<section class="section active"><div class="card"><h2>🚀 Como estudar esta trilha</h2><div class="trilha-step"><strong>1. Leia os conceitos</strong><br>Entenda as penalidades, atenuantes, agravantes e desagravo público.</div><div class="trilha-step"><strong>2. Vire os flashcards</strong><br>Toque no cartão para ver a resposta.</div><div class="trilha-step"><strong>3. Faça o quiz</strong><br>Marque a alternativa e leia o comentário.</div><div class="trilha-step"><strong>4. Revise pelo mapa final</strong><br>Use o mapa para revisão rápida antes da prova.</div></div></section>
+<section class="section"><div class="card"><h2>📘 Penalidades Éticas</h2><p>A transgressão de preceito da NBC PG 01 constitui <strong>infração ética</strong>.</p><p>Segundo a gravidade, podem ser aplicadas:</p><p><span class="badge">Advertência reservada</span></p><p><span class="badge">Censura reservada</span></p><p><span class="badge">Censura pública</span></p><h3>⚠️ Pegadinha</h3><p>Não existe <strong>advertência pública</strong> entre essas penalidades.</p></div></section>
+<section class="section"><div class="card"><h2>✅ Atenuantes</h2><ul><li>Ação em defesa de prerrogativa profissional;</li><li>Ausência de punição ética anterior;</li><li>Prestação de serviços relevantes à Contabilidade;</li><li>Aplicação de salvaguardas.</li></ul></div></section>
+<section class="section"><div class="card"><h2>🚨 Agravantes e Desagravo</h2><p><strong>Agravantes:</strong> gravidade da infração, punição ética anterior transitada em julgado e ato que macule publicamente a imagem do contador.</p><p><strong>Desagravo público:</strong> cabe quando o contador for atingido pública e injustamente no exercício profissional.</p></div></section>
+<section class="section"><div class="flash-area"><div class="flashcard" onclick="virar(this)"><div class="face frente"><small>Flashcard 1</small><h2>O que constitui infração ética na NBC PG 01?</h2></div><div class="face verso"><small>Resposta</small><p>A transgressão de preceito da NBC PG 01 constitui infração ética.</p></div></div><div class="toque">Toque no cartão para virar</div></div></section>
+<section class="section"><div class="flash-area"><div class="flashcard" onclick="virar(this)"><div class="face frente"><small>Flashcard 2</small><h2>Quais são as três penalidades éticas?</h2></div><div class="face verso"><small>Resposta</small><ul><li>Advertência reservada;</li><li>Censura reservada;</li><li>Censura pública.</li></ul></div></div><div class="toque">Toque no cartão para virar</div></div></section>
+<section class="section"><div class="flash-area"><div class="flashcard" onclick="virar(this)"><div class="face frente"><small>Flashcard 3</small><h2>Existe advertência pública?</h2></div><div class="face verso"><small>Resposta</small><p>Não. A pegadinha é trocar <strong>advertência reservada</strong> por <strong>advertência pública</strong>.</p></div></div><div class="toque">Toque no cartão para virar</div></div></section>
+<section class="section"><div class="flash-area"><div class="flashcard" onclick="virar(this)"><div class="face frente"><small>Flashcard 4</small><h2>A ausência de punição ética anterior é o quê?</h2></div><div class="face verso"><small>Resposta</small><p>É uma <strong>atenuante</strong>.</p></div></div><div class="toque">Toque no cartão para virar</div></div></section>
+<section class="section"><div class="flash-area"><div class="flashcard" onclick="virar(this)"><div class="face frente"><small>Flashcard 5</small><h2>A aplicação de salvaguardas é considerada o quê?</h2></div><div class="face verso"><small>Resposta</small><p>É considerada <strong>atenuante</strong>.</p></div></div><div class="toque">Toque no cartão para virar</div></div></section>
+<section class="section"><div class="flash-area"><div class="flashcard" onclick="virar(this)"><div class="face frente"><small>Flashcard 6</small><h2>Punição ética anterior transitada em julgado é atenuante ou agravante?</h2></div><div class="face verso"><small>Resposta</small><p>É <strong>agravante</strong>.</p></div></div><div class="toque">Toque no cartão para virar</div></div></section>
+<section class="section"><div class="flash-area"><div class="flashcard" onclick="virar(this)"><div class="face frente"><small>Flashcard 7</small><h2>Quando cabe desagravo público?</h2></div><div class="face verso"><small>Resposta</small><p>Quando o contador for atingido pública e injustamente no exercício da profissão.</p></div></div><div class="toque">Toque no cartão para virar</div></div></section>
+<section class="section"><div class="flash-area"><div class="flashcard" onclick="virar(this)"><div class="face frente"><small>Flashcard 8</small><h2>Qual é a pegadinha central das penalidades?</h2></div><div class="face verso"><small>Resposta</small><p>A banca pode inventar <strong>advertência pública</strong>. A correta é <strong>advertência reservada</strong>.</p></div></div><div class="toque">Toque no cartão para virar</div></div></section>
+<section class="section"><div class="card"><h2>🎯 Quiz 1 de 10</h2><p class="questao">1) A transgressão de preceito da NBC PG 01 constitui:</p><button class="alternativa" onclick="responder(this,true)">A) Infração ética.</button><button class="alternativa" onclick="responder(this,false)">B) Infração exclusivamente civil.</button><button class="alternativa" onclick="responder(this,false)">C) Infração tributária.</button><button class="alternativa" onclick="responder(this,false)">D) Irregularidade sem penalidade.</button><div class="feedback">✅ Correta: A. A transgressão de preceito da norma constitui infração ética.</div></div></section>
+<section class="section"><div class="card"><h2>🎯 Quiz 2 de 10</h2><p class="questao">2) São penalidades previstas na NBC PG 01, exceto:</p><button class="alternativa" onclick="responder(this,false)">A) Advertência reservada.</button><button class="alternativa" onclick="responder(this,true)">B) Advertência pública.</button><button class="alternativa" onclick="responder(this,false)">C) Censura reservada.</button><button class="alternativa" onclick="responder(this,false)">D) Censura pública.</button><div class="feedback">✅ Correta: B. A norma não prevê advertência pública.</div></div></section>
+<section class="section"><div class="card"><h2>🎯 Quiz 3 de 10</h2><p class="questao">3) A ausência de punição ética anterior é considerada:</p><button class="alternativa" onclick="responder(this,true)">A) Atenuante.</button><button class="alternativa" onclick="responder(this,false)">B) Agravante.</button><button class="alternativa" onclick="responder(this,false)">C) Penalidade.</button><button class="alternativa" onclick="responder(this,false)">D) Desagravo.</button><div class="feedback">✅ Correta: A. A ausência de punição ética anterior é atenuante.</div></div></section>
+<section class="section"><div class="card"><h2>🎯 Quiz 4 de 10</h2><p class="questao">4) A aplicação de salvaguardas pode ser considerada:</p><button class="alternativa" onclick="responder(this,true)">A) Atenuante.</button><button class="alternativa" onclick="responder(this,false)">B) Agravante.</button><button class="alternativa" onclick="responder(this,false)">C) Censura pública.</button><button class="alternativa" onclick="responder(this,false)">D) Advertência pública.</button><div class="feedback">✅ Correta: A. A aplicação de salvaguardas é uma atenuante.</div></div></section>
+<section class="section"><div class="card"><h2>🎯 Quiz 5 de 10</h2><p class="questao">5) A gravidade da infração é considerada:</p><button class="alternativa" onclick="responder(this,false)">A) Atenuante.</button><button class="alternativa" onclick="responder(this,true)">B) Agravante.</button><button class="alternativa" onclick="responder(this,false)">C) Penalidade reservada.</button><button class="alternativa" onclick="responder(this,false)">D) Desagravo público.</button><div class="feedback">✅ Correta: B. A gravidade da infração é agravante.</div></div></section>
+<section class="section"><div class="card"><h2>🎯 Quiz 6 de 10</h2><p class="questao">6) A punição ética anterior transitada em julgado é:</p><button class="alternativa" onclick="responder(this,false)">A) Atenuante.</button><button class="alternativa" onclick="responder(this,true)">B) Agravante.</button><button class="alternativa" onclick="responder(this,false)">C) Salvaguarda.</button><button class="alternativa" onclick="responder(this,false)">D) Prerrogativa profissional.</button><div class="feedback">✅ Correta: B. A punição ética anterior transitada em julgado é agravante.</div></div></section>
+<section class="section"><div class="card"><h2>🎯 Quiz 7 de 10</h2><p class="questao">7) Ação ou omissão que macule publicamente a imagem do contador é:</p><button class="alternativa" onclick="responder(this,false)">A) Atenuante.</button><button class="alternativa" onclick="responder(this,true)">B) Agravante.</button><button class="alternativa" onclick="responder(this,false)">C) Censura reservada.</button><button class="alternativa" onclick="responder(this,false)">D) Desagravo público.</button><div class="feedback">✅ Correta: B. Esse fato pode agravar a sanção ética.</div></div></section>
+<section class="section"><div class="card"><h2>🎯 Quiz 8 de 10</h2><p class="questao">8) A ação desenvolvida em defesa de prerrogativa profissional é:</p><button class="alternativa" onclick="responder(this,true)">A) Atenuante.</button><button class="alternativa" onclick="responder(this,false)">B) Agravante.</button><button class="alternativa" onclick="responder(this,false)">C) Penalidade.</button><button class="alternativa" onclick="responder(this,false)">D) Infração ética automática.</button><div class="feedback">✅ Correta: A. A defesa de prerrogativa profissional pode atenuar a sanção.</div></div></section>
+<section class="section"><div class="card"><h2>🎯 Quiz 9 de 10</h2><p class="questao">9) O contador pode requerer desagravo público quando for atingido:</p><button class="alternativa" onclick="responder(this,false)">A) Apenas de forma privada.</button><button class="alternativa" onclick="responder(this,true)">B) Pública e injustamente no exercício da profissão.</button><button class="alternativa" onclick="responder(this,false)">C) Por qualquer crítica feita por cliente.</button><button class="alternativa" onclick="responder(this,false)">D) Apenas após censura pública.</button><div class="feedback">✅ Correta: B. O desagravo público cabe quando o contador é atingido pública e injustamente no exercício profissional.</div></div></section>
+<section class="section"><div class="card"><h2>🎯 Quiz 10 de 10</h2><p class="questao">10) Estão corretas como penalidades éticas:</p><button class="alternativa" onclick="responder(this,false)">A) Advertência pública, censura pública e multa.</button><button class="alternativa" onclick="responder(this,true)">B) Advertência reservada, censura reservada e censura pública.</button><button class="alternativa" onclick="responder(this,false)">C) Suspensão, advertência pública e multa.</button><button class="alternativa" onclick="responder(this,false)">D) Cassação, multa e advertência pública.</button><div class="feedback">✅ Correta: B. São essas as três penalidades previstas no trecho estudado.</div></div></section>
+<section class="section"><div class="card"><h2>🧠 Mapa Final</h2><div class="mapa"><div class="no"><strong>📘 NBC PG 01</strong><br>Código de Ética do Profissional Contador.</div><div class="no"><strong>⚖️ Penalidades</strong><br>Advertência reservada;<br>Censura reservada;<br>Censura pública.</div><div class="no"><strong>✅ Atenuantes</strong><br>Defesa de prerrogativa profissional;<br>Ausência de punição ética anterior;<br>Serviços relevantes à Contabilidade;<br>Aplicação de salvaguardas.</div><div class="no"><strong>🚨 Agravantes</strong><br>Gravidade da infração;<br>Punição ética anterior transitada em julgado;<br>Macular publicamente a imagem do contador.</div><div class="no"><strong>🛡️ Desagravo Público</strong><br>Quando o contador for atingido pública e injustamente no exercício da profissão.</div></div></div></section>
+<footer>Curso de Contabilidade Professor Moreira • WhatsApp (61) 98532-3574</footer>
 </div>
-</section>
-
-<section class="section">
-<div class="card">
-<h2>✅ Atenuantes</h2>
-<ul>
-<li>Ação em defesa de prerrogativa profissional;</li>
-<li>Ausência de punição ética anterior;</li>
-<li>Prestação de serviços relevantes à Contabilidade;</li>
-<li>Aplicação de salvaguardas.</li>
-</ul>
-</div>
-</section>
-
-<section class="section">
-<div class="card">
-<h2>🚨 Agravantes</h2>
-<ul>
-<li>Ação ou omissão que macule publicamente a imagem do contador;</li>
-<li>Punição ética anterior transitada em julgado;</li>
-<li>Gravidade da infração.</li>
-</ul>
-</div>
-</section>
-
-<section class="section">
-<div class="card">
-<h2>🛡️ Desagravo Público</h2>
-<p>O contador pode requerer desagravo público ao CRC quando for atingido:</p>
-<ul>
-<li>Publicamente;</li>
-<li>Injustamente;</li>
-<li>No exercício da profissão.</li>
-</ul>
-</div>
-</section>
-
-<!-- QUIZ 1 -->
-<section class="section"><div class="card">
-<h2>🎯 Quiz 1 de 10</h2>
-<p class="questao">1) A transgressão de preceito da NBC PG 01 constitui:</p>
-<button class="alternativa" onclick="responder(this,true)">A) Infração ética.</button>
-<button class="alternativa" onclick="responder(this,false)">B) Infração exclusivamente civil.</button>
-<button class="alternativa" onclick="responder(this,false)">C) Infração tributária.</button>
-<button class="alternativa" onclick="responder(this,false)">D) Irregularidade sem penalidade.</button>
-<div class="feedback">✅ Correta: A. A transgressão de preceito da norma constitui infração ética.</div>
-</div></section>
-
-<!-- QUIZ 2 -->
-<section class="section"><div class="card">
-<h2>🎯 Quiz 2 de 10</h2>
-<p class="questao">2) São penalidades previstas na NBC PG 01, exceto:</p>
-<button class="alternativa" onclick="responder(this,false)">A) Advertência reservada.</button>
-<button class="alternativa" onclick="responder(this,true)">B) Advertência pública.</button>
-<button class="alternativa" onclick="responder(this,false)">C) Censura reservada.</button>
-<button class="alternativa" onclick="responder(this,false)">D) Censura pública.</button>
-<div class="feedback">✅ Correta: B. A norma não prevê advertência pública.</div>
-</div></section>
-
-<!-- QUIZ 3 -->
-<section class="section"><div class="card">
-<h2>🎯 Quiz 3 de 10</h2>
-<p class="questao">3) A ausência de punição ética anterior é considerada:</p>
-<button class="alternativa" onclick="responder(this,true)">A) Atenuante.</button>
-<button class="alternativa" onclick="responder(this,false)">B) Agravante.</button>
-<button class="alternativa" onclick="responder(this,false)">C) Penalidade.</button>
-<button class="alternativa" onclick="responder(this,false)">D) Desagravo.</button>
-<div class="feedback">✅ Correta: A. A ausência de punição ética anterior é atenuante.</div>
-</div></section>
-
-<!-- QUIZ 4 -->
-<section class="section"><div class="card">
-<h2>🎯 Quiz 4 de 10</h2>
-<p class="questao">4) A aplicação de salvaguardas pode ser considerada:</p>
-<button class="alternativa" onclick="responder(this,true)">A) Atenuante.</button>
-<button class="alternativa" onclick="responder(this,false)">B) Agravante.</button>
-<button class="alternativa" onclick="responder(this,false)">C) Censura pública.</button>
-<button class="alternativa" onclick="responder(this,false)">D) Advertência pública.</button>
-<div class="feedback">✅ Correta: A. A aplicação de salvaguardas é uma atenuante.</div>
-</div></section>
-
-<!-- QUIZ 5 -->
-<section class="section"><div class="card">
-<h2>🎯 Quiz 5 de 10</h2>
-<p class="questao">5) A gravidade da infração é considerada:</p>
-<button class="alternativa" onclick="responder(this,false)">A) Atenuante.</button>
-<button class="alternativa" onclick="responder(this,true)">B) Agravante.</button>
-<button class="alternativa" onclick="responder(this,false)">C) Penalidade reservada.</button>
-<button class="alternativa" onclick="responder(this,false)">D) Desagravo público.</button>
-<div class="feedback">✅ Correta: B. A gravidade da infração é agravante.</div>
-</div></section>
-
-<!-- QUIZ 6 -->
-<section class="section"><div class="card">
-<h2>🎯 Quiz 6 de 10</h2>
-<p class="questao">6) A punição ética anterior transitada em julgado é:</p>
-<button class="alternativa" onclick="responder(this,false)">A) Atenuante.</button>
-<button class="alternativa" onclick="responder(this,true)">B) Agravante.</button>
-<button class="alternativa" onclick="responder(this,false)">C) Salvaguarda.</button>
-<button class="alternativa" onclick="responder(this,false)">D) Prerrogativa profissional.</button>
-<div class="feedback">✅ Correta: B. A punição ética anterior transitada em julgado é agravante.</div>
-</div></section>
-
-<!-- QUIZ 7 -->
-<section class="section"><div class="card">
-<h2>🎯 Quiz 7 de 10</h2>
-<p class="questao">7) Ação ou omissão que macule publicamente a imagem do contador é:</p>
-<button class="alternativa" onclick="responder(this,false)">A) Atenuante.</button>
-<button class="alternativa" onclick="responder(this,true)">B) Agravante.</button>
-<button class="alternativa" onclick="responder(this,false)">C) Censura reservada.</button>
-<button class="alternativa" onclick="responder(this,false)">D) Desagravo público.</button>
-<div class="feedback">✅ Correta: B. Esse fato pode agravar a sanção ética.</div>
-</div></section>
-
-<!-- QUIZ 8 -->
-<section class="section"><div class="card">
-<h2>🎯 Quiz 8 de 10</h2>
-<p class="questao">8) A ação desenvolvida em defesa de prerrogativa profissional é:</p>
-<button class="alternativa" onclick="responder(this,true)">A) Atenuante.</button>
-<button class="alternativa" onclick="responder(this,false)">B) Agravante.</button>
-<button class="alternativa" onclick="responder(this,false)">C) Penalidade.</button>
-<button class="alternativa" onclick="responder(this,false)">D) Infração ética automática.</button>
-<div class="feedback">✅ Correta: A. A defesa de prerrogativa profissional pode atenuar a sanção.</div>
-</div></section>
-
-<!-- QUIZ 9 -->
-<section class="section"><div class="card">
-<h2>🎯 Quiz 9 de 10</h2>
-<p class="questao">9) O contador pode requerer desagravo público quando for atingido:</p>
-<button class="alternativa" onclick="responder(this,false)">A) Apenas de forma privada.</button>
-<button class="alternativa" onclick="responder(this,true)">B) Pública e injustamente no exercício da profissão.</button>
-<button class="alternativa" onclick="responder(this,false)">C) Por qualquer crítica feita por cliente.</button>
-<button class="alternativa" onclick="responder(this,false)">D) Apenas após censura pública.</button>
-<div class="feedback">✅ Correta: B. O desagravo público cabe quando o contador é atingido pública e injustamente no exercício profissional.</div>
-</div></section>
-
-<!-- QUIZ 10 -->
-<section class="section"><div class="card">
-<h2>🎯 Quiz 10 de 10</h2>
-<p class="questao">10) Estão corretas como penalidades éticas:</p>
-<button class="alternativa" onclick="responder(this,false)">A) Advertência pública, censura pública e multa.</button>
-<button class="alternativa" onclick="responder(this,true)">B) Advertência reservada, censura reservada e censura pública.</button>
-<button class="alternativa" onclick="responder(this,false)">C) Suspensão, advertência pública e multa.</button>
-<button class="alternativa" onclick="responder(this,false)">D) Cassação, multa e advertência pública.</button>
-<div class="feedback">✅ Correta: B. São essas as três penalidades previstas no trecho estudado.</div>
-</div></section>
-
-<!-- MAPA -->
-<section class="section">
-<div class="card">
-<h2>🧠 Mapa Mental Final</h2>
-<div class="mapa">
-<div class="no"><strong>📘 NBC PG 01</strong><br>Código de Ética do Profissional Contador.</div>
-<div class="no"><strong>⚖️ Penalidades</strong><br>Advertência reservada;<br>Censura reservada;<br>Censura pública.</div>
-<div class="no"><strong>✅ Atenuantes</strong><br>Defesa de prerrogativa profissional;<br>Ausência de punição ética anterior;<br>Serviços relevantes à Contabilidade;<br>Aplicação de salvaguardas.</div>
-<div class="no"><strong>🚨 Agravantes</strong><br>Gravidade da infração;<br>Punição ética anterior transitada em julgado;<br>Macular publicamente a imagem do contador.</div>
-<div class="no"><strong>🛡️ Desagravo Público</strong><br>Quando o contador for atingido pública e injustamente no exercício da profissão.</div>
-</div>
-</div>
-</section>
-
-<footer>Curso de Contabilidade Professor Moreira</footer>
-
-</div>
-
-<div class="nav">
-<button onclick="voltar()" id="btnVoltar">⬅ Voltar</button>
-<button onclick="reiniciar()">🔄 Reiniciar</button>
-<button onclick="proximo()" id="btnProximo">Próxima ➡</button>
-</div>
-
+<div class="nav"><button onclick="voltar()" id="btnVoltar">⬅ Voltar</button><button onclick="reiniciar()">🔄 Reiniciar</button><button onclick="proximo()" id="btnProximo">Próxima ➡</button></div>
 <script>
-let telaAtual=0;
-const telas=document.querySelectorAll(".section");
-const progress=document.getElementById("progress");
-const btnVoltar=document.getElementById("btnVoltar");
-const btnProximo=document.getElementById("btnProximo");
-
-function mostrarTela(){
-  telas.forEach((tela,index)=>{
-    tela.classList.toggle("active",index===telaAtual);
-  });
-
-  progress.textContent="Tela "+(telaAtual+1)+" de "+telas.length;
-
-  btnVoltar.disabled=telaAtual===0;
-  btnProximo.disabled=telaAtual===telas.length-1;
-}
-
-function proximo(){
-  if(telaAtual<telas.length-1){
-    telaAtual++;
-    mostrarTela();
-    window.scrollTo(0,0);
-  }
-}
-
-function voltar(){
-  if(telaAtual>0){
-    telaAtual--;
-    mostrarTela();
-    window.scrollTo(0,0);
-  }
-}
-
-function irPara(numero){
-  telaAtual=numero;
-  mostrarTela();
-  window.scrollTo(0,0);
-}
-
-function reiniciar(){
-  telaAtual=0;
-
-  document.querySelectorAll(".alternativa").forEach(btn=>{
-    btn.classList.remove("correta","errada");
-    btn.disabled=false;
-  });
-
-  document.querySelectorAll(".feedback").forEach(f=>{
-    f.style.display="none";
-  });
-
-  mostrarTela();
-  window.scrollTo(0,0);
-}
-
-function responder(botao,correto){
-  const card=botao.closest(".card");
-  const botoes=card.querySelectorAll(".alternativa");
-  const feedback=card.querySelector(".feedback");
-
-  botoes.forEach(b=>b.disabled=true);
-
-  if(correto){
-    botao.classList.add("correta");
-  }else{
-    botao.classList.add("errada");
-    botoes.forEach(b=>{
-      if(b.getAttribute("onclick").includes("true")){
-        b.classList.add("correta");
-      }
-    });
-  }
-
-  feedback.style.display="block";
-}
-
-mostrarTela();
+let telaAtual=0;const telas=document.querySelectorAll('.section');const progress=document.getElementById('progress');const btnVoltar=document.getElementById('btnVoltar');const btnProximo=document.getElementById('btnProximo');const bloqueio=document.getElementById('bloqueio');
+function mostrarTela(){telas.forEach((tela,index)=>tela.classList.toggle('active',index===telaAtual));progress.textContent='Tela '+(telaAtual+1)+' de '+telas.length;btnVoltar.disabled=telaAtual===0;btnProximo.disabled=telaAtual===telas.length-1;localStorage.setItem('pm_trilha_tela',telaAtual)}
+function proximo(){if(telaAtual<telas.length-1){telaAtual++;mostrarTela();window.scrollTo(0,0)}}
+function voltar(){if(telaAtual>0){telaAtual--;mostrarTela();window.scrollTo(0,0)}}
+function irPara(numero){telaAtual=numero;mostrarTela();window.scrollTo(0,0)}
+function reiniciar(){telaAtual=0;document.querySelectorAll('.alternativa').forEach(btn=>{btn.classList.remove('correta','errada');btn.disabled=false});document.querySelectorAll('.feedback').forEach(f=>f.style.display='none');document.querySelectorAll('.flashcard').forEach(c=>c.classList.remove('virado'));mostrarTela();window.scrollTo(0,0)}
+function responder(botao,correto){const card=botao.closest('.card');const botoes=card.querySelectorAll('.alternativa');const feedback=card.querySelector('.feedback');botoes.forEach(b=>b.disabled=true);if(correto){botao.classList.add('correta')}else{botao.classList.add('errada');botoes.forEach(b=>{if(b.getAttribute('onclick').includes('true'))b.classList.add('correta')})}feedback.style.display='block'}
+function virar(card){card.classList.toggle('virado')}
+function nomeValido(){const nome=document.getElementById('nomeAluno').value.trim();if(nome.length<3){alert('Digite o nome do aluno para liberar.');return null}localStorage.setItem('pm_nome_aluno',nome);return nome}
+function enviarNome(){const nome=nomeValido();if(!nome)return;const texto=encodeURIComponent('Professor Moreira, meu nome é '+nome+' e vou iniciar a trilha mobile NBC PG 01.');window.open('https://wa.me/5561985323574?text='+texto,'_blank')}
+function liberarTrilha(){const nome=nomeValido();if(!nome)return;localStorage.setItem('pm_trilha_liberada','sim');bloqueio.classList.add('oculto')}
+window.addEventListener('load',()=>{if(localStorage.getItem('pm_nome_aluno'))document.getElementById('nomeAluno').value=localStorage.getItem('pm_nome_aluno');if(localStorage.getItem('pm_trilha_liberada')==='sim')bloqueio.classList.add('oculto');const salva=parseInt(localStorage.getItem('pm_trilha_tela')||'0',10);if(!isNaN(salva)&&salva>=0&&salva<telas.length)telaAtual=salva;mostrarTela()});
 </script>
-
 </body>
 </html>
